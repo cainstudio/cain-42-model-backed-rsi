@@ -1,0 +1,32 @@
+{
+ "schema": "cain42.omega_publication_seals.subset.v1",
+ "meaning": "The OMEGA seal recorded for each bundle in this repository, copied from the public seal index. A seal certifies that CAIN-42 re-ran the bundle's own verifier and the IP guard at sealed_at; it is not proof the claim is true.",
+ "seals": {
+  "model-rsi-1b-real-llm-discovery-2026-12-01": {
+   "seal_label": "OMEGA-000001568",
+   "seal_number": 1568,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "89525e4bd2e1b05ea0bf9f22c685d9cd16ef0820a473103cae22941d45134d2f",
+   "verifier": "recorded seal (entry rebuilt from the signed seal file)",
+   "ip_flagged": 0,
+   "decision_id": "fd_94d7e7d60bd14817bfc2f2b3",
+   "sealed_at": "2026-12-01T16:10:09Z",
+   "bundle": "https://clawx.click/evidence/model-rsi-1b-real-llm-discovery-2026-12-01/",
+   "restored_from_signed_seal": true
+  },
+  "model-rsi-1-real-llm-discovery-2026-12-01": {
+   "seal_label": "OMEGA-000001567",
+   "seal_number": 1567,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "a4ad92f9d6a1dc85c1d639728b1d91ea1176901724b816092cd713120d3550f5",
+   "verifier": "recorded seal (entry rebuilt from the signed seal file)",
+   "ip_flagged": 0,
+   "decision_id": "fd_afeb19aa48ca4fb08c6bd7c0",
+   "sealed_at": "2026-12-01T16:08:50Z",
+   "bundle": "https://clawx.click/evidence/model-rsi-1-real-llm-discovery-2026-12-01/",
+   "restored_from_signed_seal": true
+  }
+ }
+}

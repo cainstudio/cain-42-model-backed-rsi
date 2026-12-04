@@ -1,0 +1,20 @@
+[
+ {
+  "bundle": "model-rsi-1b-real-llm-discovery-2026-12-01",
+  "seal": "OMEGA-000001568",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T16:10:09Z",
+  "sealed_merkle_root": "89525e4bd2e1b05ea0bf9f22c685d9cd16ef0820a473103cae22941d45134d2f",
+  "root_matches": true,
+  "study_verdict": "MODEL_ASSISTED_MECHANISM_DISCOVERY_SUPPORTED"
+ },
+ {
+  "bundle": "model-rsi-1-real-llm-discovery-2026-12-01",
+  "seal": "OMEGA-000001567",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T16:08:50Z",
+  "sealed_merkle_root": "a4ad92f9d6a1dc85c1d639728b1d91ea1176901724b816092cd713120d3550f5",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ }
+]
