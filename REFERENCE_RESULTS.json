@@ -1,0 +1,42 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 2,
+  "PASS": 2,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "verifiers_run_ok": 2,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "model-rsi-1-real-llm-discovery-2026-12-01",
+   "seal": "OMEGA-000001567",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_model_rsi_1_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
+  },
+  {
+   "bundle": "model-rsi-1b-real-llm-discovery-2026-12-01",
+   "seal": "OMEGA-000001568",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_model_rsi_1b_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
+  }
+ ]
+}
